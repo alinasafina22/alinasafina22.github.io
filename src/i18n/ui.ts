@@ -387,6 +387,7 @@ const TAGS: Record<string, Record<Locale, string>> = {
   'ужасы': { en: 'horror', ru: 'ужасы' },
   'приключения': { en: 'adventure', ru: 'приключения' },
   'ромком': { en: 'rom-com', ru: 'ромком' },
+  'драма': { en: 'drama', ru: 'драма' },
   'сайты': { en: 'websites', ru: 'сайты' },
   'учебники': { en: 'textbooks', ru: 'учебники' },
   'комиксы': { en: 'comics', ru: 'комиксы' },
