@@ -3,7 +3,7 @@ title: "Конец романа"
 author: "Грэм Грин"
 tags: ["классика", "любовный роман"]
 cover: "./covers/konets-romana.jpg"
-status: reading
+status: dnf
 startDate: 2026-12-22
 plan: 2026
 updated: 2026-11-23
