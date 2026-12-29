@@ -17,7 +17,7 @@ ingredients:
       - "380 g sweetened condensed milk (1 can)"
   - group: "Decoration"
     items:
-      - "Nuts to taste"
+      - "Shredded coconut to taste"
 steps:
   - "Melt the butter with the sugar over a water bath, stirring."
   - "Remove from the water bath, let the mixture cool slightly, then add the eggs and honey. Mix well."
@@ -27,8 +27,8 @@ steps:
   - "Divide the dough into ten equal pieces and roll each thinly."
   - "Bake the layers one at a time on a flour-dusted baking tray at 180°C for about 4–6 minutes, until lightly golden. Cool completely."
   - "Mix the chilled thick sour cream with the sweetened condensed milk until smooth. Do not add butter or extra sugar to the cream."
-  - "Spread the cream between the layers, cover the top and sides and decorate with nuts."
+  - "Spread the cream between the layers, cover the top and sides and sprinkle with shredded coconut."
   - "Refrigerate for 8–12 hours to allow the layers to soften."
 ---
 
-From the family recipe notebook. The original cake-layer proportions are preserved; cup-to-gram conversions are approximate (250 ml cup). Add flour gradually. The cream has been adapted to use thick sour cream and sweetened condensed milk instead of butter. This makes about 1.18 kg of cream for one cake. Baking temperature, baking time and chilling time are suggested estimates, as the handwritten recipe does not specify them. If the sour cream is runny, strain it in the refrigerator first.
+From the family recipe notebook. The original cake-layer proportions are preserved; cup-to-gram conversions are approximate (250 ml cup). Add flour gradually. The cream has been adapted to use thick sour cream and sweetened condensed milk instead of butter. This makes about 1.18 kg of cream for one cake.
